@@ -98,5 +98,10 @@ namespace MunicipalServicesApp
         {
             this.Close();
         }
+
+        private void lvRequests_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
